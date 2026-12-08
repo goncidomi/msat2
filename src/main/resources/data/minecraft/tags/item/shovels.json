@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "msat:copper_shovel",
+    "msat:aluminium_shovel",
+    "msat:red_diamondshovel"
+  ]
+}

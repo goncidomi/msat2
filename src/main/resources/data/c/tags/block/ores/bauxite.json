@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "msat:deepslate_bauxite_ore",
+    "msat:bauxite_ore"
+  ]
+}

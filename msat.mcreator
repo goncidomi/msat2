@@ -1,0 +1,1049 @@
+{
+  "mod_elements": [
+    {
+      "name": "CopperSword",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "copper_sword",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/msat/models/item/copper_sword.json",
+          "src/main/java/net/mcreator/msat/item/CopperSwordItem.java"
+        ]
+      },
+      "path": "~/Copper"
+    },
+    {
+      "name": "RedDiamondSwords",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "red_diamond_swords",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/msat/item/RedDiamondSwordsItem.java",
+          "src/main/resources/assets/msat/models/item/red_diamond_swords.json"
+        ]
+      },
+      "path": "~/Red Diamond"
+    },
+    {
+      "name": "RedDiamondOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "red_diamond_ore",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/neoforge/biome_modifier/red_diamond_ore_biome_modifier.json",
+          "src/main/java/net/mcreator/msat/block/RedDiamondOreBlock.java",
+          "src/main/resources/assets/msat/blockstates/red_diamond_ore.json",
+          "src/main/resources/assets/msat/models/block/red_diamond_ore.json",
+          "src/main/resources/data/msat/worldgen/configured_feature/red_diamond_ore.json",
+          "src/main/resources/assets/msat/models/item/red_diamond_ore.json",
+          "src/main/resources/data/msat/worldgen/placed_feature/red_diamond_ore.json",
+          "src/main/resources/data/msat/loot_table/blocks/red_diamond_ore.json"
+        ]
+      },
+      "path": "~/Red Diamond"
+    },
+    {
+      "name": "RedDiamondBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "red_diamond_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/loot_table/blocks/red_diamond_block.json",
+          "src/main/resources/assets/msat/blockstates/red_diamond_block.json",
+          "src/main/resources/assets/msat/models/item/red_diamond_block.json",
+          "src/main/resources/assets/msat/models/block/red_diamond_block.json",
+          "src/main/java/net/mcreator/msat/block/RedDiamondBlockBlock.java"
+        ]
+      },
+      "path": "~/Red Diamond"
+    },
+    {
+      "name": "RedDiamond",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "red_diamond",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/msat/models/item/red_diamond.json",
+          "src/main/java/net/mcreator/msat/item/RedDiamondItem.java"
+        ]
+      },
+      "path": "~/Red Diamond"
+    },
+    {
+      "name": "DeepslateRedDiamondOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "deepslate_red_diamond_ore",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/msat/block/DeepslateRedDiamondOreBlock.java",
+          "src/main/resources/data/msat/worldgen/configured_feature/deepslate_red_diamond_ore.json",
+          "src/main/resources/data/msat/loot_table/blocks/deepslate_red_diamond_ore.json",
+          "src/main/resources/assets/msat/models/item/deepslate_red_diamond_ore.json",
+          "src/main/resources/assets/msat/blockstates/deepslate_red_diamond_ore.json",
+          "src/main/resources/data/msat/neoforge/biome_modifier/deepslate_red_diamond_ore_biome_modifier.json",
+          "src/main/resources/data/msat/worldgen/placed_feature/deepslate_red_diamond_ore.json",
+          "src/main/resources/assets/msat/models/block/deepslate_red_diamond_ore.json"
+        ]
+      },
+      "path": "~/Red Diamond"
+    },
+    {
+      "name": "RedDiamondPickaxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "red_diamond_pickaxe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/msat/models/item/red_diamond_pickaxe.json",
+          "src/main/java/net/mcreator/msat/item/RedDiamondPickaxeItem.java"
+        ]
+      },
+      "path": "~/Red Diamond"
+    },
+    {
+      "name": "RedDiamondAxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "red_diamond_axe",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/msat/item/RedDiamondAxeItem.java",
+          "src/main/resources/assets/msat/models/item/red_diamond_axe.json"
+        ]
+      },
+      "path": "~/Red Diamond"
+    },
+    {
+      "name": "RedDiamondhoe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "red_diamondhoe",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/msat/item/RedDiamondhoeItem.java",
+          "src/main/resources/assets/msat/models/item/red_diamondhoe.json"
+        ]
+      },
+      "path": "~/Red Diamond"
+    },
+    {
+      "name": "RedDiamondshovel",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "red_diamondshovel",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/msat/item/RedDiamondshovelItem.java",
+          "src/main/resources/assets/msat/models/item/red_diamondshovel.json"
+        ]
+      },
+      "path": "~/Red Diamond"
+    },
+    {
+      "name": "CopperShovel",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "copper_shovel",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/msat/models/item/copper_shovel.json",
+          "src/main/java/net/mcreator/msat/item/CopperShovelItem.java"
+        ]
+      },
+      "path": "~/Copper"
+    },
+    {
+      "name": "CopperAxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "copper_axe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/msat/models/item/copper_axe.json",
+          "src/main/java/net/mcreator/msat/item/CopperAxeItem.java"
+        ]
+      },
+      "path": "~/Copper"
+    },
+    {
+      "name": "Copperpickaxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "copper_pickaxe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/msat/models/item/copper_pickaxe.json",
+          "src/main/java/net/mcreator/msat/item/CopperpickaxeItem.java"
+        ]
+      },
+      "path": "~/Copper"
+    },
+    {
+      "name": "Copperhoe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "copper_hoe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/msat/models/item/copper_hoe.json",
+          "src/main/java/net/mcreator/msat/item/CopperhoeItem.java"
+        ]
+      },
+      "path": "~/Copper"
+    },
+    {
+      "name": "CopAxe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cop_axe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/cop_axe.json"
+        ]
+      },
+      "path": "~/Copper"
+    },
+    {
+      "name": "Bauxiteore",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bauxite_ore",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/msat/blockstates/bauxite_ore.json",
+          "src/main/resources/data/msat/neoforge/biome_modifier/bauxite_ore_biome_modifier.json",
+          "src/main/resources/assets/msat/models/item/bauxite_ore.json",
+          "src/main/resources/assets/msat/models/block/bauxite_ore.json",
+          "src/main/resources/data/msat/worldgen/placed_feature/bauxite_ore.json",
+          "src/main/java/net/mcreator/msat/block/BauxiteoreBlock.java",
+          "src/main/resources/data/msat/loot_table/blocks/bauxite_ore.json",
+          "src/main/resources/data/msat/worldgen/configured_feature/bauxite_ore.json"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "DeepslateBauxiteOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "deepslate_bauxite_ore",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/neoforge/biome_modifier/deepslate_bauxite_ore_biome_modifier.json",
+          "src/main/resources/data/msat/loot_table/blocks/deepslate_bauxite_ore.json",
+          "src/main/resources/assets/msat/models/block/deepslate_bauxite_ore.json",
+          "src/main/resources/data/msat/worldgen/configured_feature/deepslate_bauxite_ore.json",
+          "src/main/java/net/mcreator/msat/block/DeepslateBauxiteOreBlock.java",
+          "src/main/resources/assets/msat/blockstates/deepslate_bauxite_ore.json",
+          "src/main/resources/assets/msat/models/item/deepslate_bauxite_ore.json",
+          "src/main/resources/data/msat/worldgen/placed_feature/deepslate_bauxite_ore.json"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "AluminiumIngot",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "aluminium_ingot",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/msat/models/item/aluminium_ingot.json",
+          "src/main/java/net/mcreator/msat/item/AluminiumIngotItem.java"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "AluGetFBaux",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alu_get_f_baux",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/alu_get_f_baux.json"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "AluGetFDeepBau",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alu_get_f_deep_bau",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/alu_get_f_deep_bau.json"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "RedDBlocktoRedD",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "red_d_blockto_red_d",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/red_d_blockto_red_d.json"
+        ]
+      },
+      "path": "~/Red Diamond"
+    },
+    {
+      "name": "CopPicC",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cop_pic_c",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/cop_pic_c.json"
+        ]
+      },
+      "path": "~/Copper"
+    },
+    {
+      "name": "AluminiumShovel",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "aluminium_shovel",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/msat/item/AluminiumShovelItem.java",
+          "src/main/resources/assets/msat/models/item/aluminium_shovel.json"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "AluminiumSword",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "aluminium_sword",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/msat/item/AluminiumSwordItem.java",
+          "src/main/resources/assets/msat/models/item/aluminium_sword.json"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "AluminiumNugget",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "aluminium_nugget",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/msat/models/item/aluminium_nugget.json",
+          "src/main/java/net/mcreator/msat/item/AluminiumNuggetItem.java"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "AluBloToAlu",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alu_blo_to_alu",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/alu_blo_to_alu.json"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "AluminiumBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "aluminium_block",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/msat/block/AluminiumBlockBlock.java",
+          "src/main/resources/assets/msat/blockstates/aluminium_block.json",
+          "src/main/resources/data/msat/loot_table/blocks/aluminium_block.json",
+          "src/main/resources/assets/msat/models/item/aluminium_block.json",
+          "src/main/resources/assets/msat/models/block/aluminium_block.json"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "RedDBlock",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "red_d_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/red_d_block.json"
+        ]
+      },
+      "path": "~/Red Diamond"
+    },
+    {
+      "name": "AluSwoC",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alu_swo_c",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/alu_swo_c.json"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "RawBauBloC",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "raw_bau_blo_c",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/raw_bau_blo_c.json"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "RawBauBloToRawBau",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "raw_bau_blo_to_raw_bau",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/raw_bau_blo_to_raw_bau.json"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "CopSwoC",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cop_swo_c",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/cop_swo_c.json"
+        ]
+      },
+      "path": "~/Copper"
+    },
+    {
+      "name": "RedDShoC",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "red_d_sho_c",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/red_d_sho_c.json"
+        ]
+      },
+      "path": "~/Red Diamond"
+    },
+    {
+      "name": "RedDHoeC",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "red_d_hoe_c",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/red_d_hoe_c.json"
+        ]
+      },
+      "path": "~/Red Diamond"
+    },
+    {
+      "name": "AluminiumHoe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "aluminium_hoe",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/msat/item/AluminiumHoeItem.java",
+          "src/main/resources/assets/msat/models/item/aluminium_hoe.json"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "AluFAluNug",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alu_f_alu_nug",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/alu_f_alu_nug.json"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "RedDSwoC",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "red_d_swo_c",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/red_d_swo_c.json"
+        ]
+      },
+      "path": "~/Red Diamond"
+    },
+    {
+      "name": "AluShoC",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alu_sho_c",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/alu_sho_c.json"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "AluGetFrRawBaux",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alu_get_fr_raw_baux",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/alu_get_fr_raw_baux.json"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "CopShoC",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cop_sho_c",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/cop_sho_c.json"
+        ]
+      },
+      "path": "~/Copper"
+    },
+    {
+      "name": "CopHoeC",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cop_hoe_c",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/cop_hoe_c.json"
+        ]
+      },
+      "path": "~/Copper"
+    },
+    {
+      "name": "RedDPicC",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "red_d_pic_c",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/red_d_pic_c.json"
+        ]
+      },
+      "path": "~/Red Diamond"
+    },
+    {
+      "name": "RawBauxiteBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "raw_bauxite_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/msat/models/block/raw_bauxite_block.json",
+          "src/main/resources/assets/msat/blockstates/raw_bauxite_block.json",
+          "src/main/resources/assets/msat/models/item/raw_bauxite_block.json",
+          "src/main/java/net/mcreator/msat/block/RawBauxiteBlockBlock.java",
+          "src/main/resources/data/msat/loot_table/blocks/raw_bauxite_block.json"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "AluPicC",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alu_pic_c",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/alu_pic_c.json"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "AluminiumAxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "aluminium_axe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/msat/models/item/aluminium_axe.json",
+          "src/main/java/net/mcreator/msat/item/AluminiumAxeItem.java"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "AluAxe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alu_axe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/alu_axe.json"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "AluBloC",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alu_blo_c",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/alu_blo_c.json"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "AluminiumPickaxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "aluminium_pickaxe",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/msat/item/AluminiumPickaxeItem.java",
+          "src/main/resources/assets/msat/models/item/aluminium_pickaxe.json"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "RawBauxite",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "raw_bauxite",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/msat/models/item/raw_bauxite.json",
+          "src/main/java/net/mcreator/msat/item/RawBauxiteItem.java"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "AluNugC",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alu_nug_c",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/alu_nug_c.json"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "AluHoeC",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alu_hoe_c",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/alu_hoe_c.json"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "RedDAxeC",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "red_d_axe_c",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/red_d_axe_c.json"
+        ]
+      },
+      "path": "~/Red Diamond"
+    },
+    {
+      "name": "AlbrdustToAlbr",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "albrdust_to_albr",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/albrdust_to_albr.json",
+          "src/main/resources/data/msat/advancement/recipes/albrdust_to_albr.json"
+        ]
+      },
+      "path": "~/Bronze"
+    },
+    {
+      "name": "Bronze",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bronze",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/msat/models/item/bronze_leggings.json",
+          "src/main/resources/assets/msat/models/item/bronze_helmet.json",
+          "src/main/resources/assets/msat/models/item/bronze_boots.json",
+          "src/main/resources/assets/msat/models/item/bronze_chestplate.json",
+          "src/main/java/net/mcreator/msat/item/BronzeItem.java"
+        ]
+      },
+      "path": "~/Bronze"
+    },
+    {
+      "name": "AluminiumDustToAluminium",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "aluminium_dust_to_aluminium",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/advancement/recipes/aluminium_dust_to_aluminium.json",
+          "src/main/resources/data/msat/recipe/aluminium_dust_to_aluminium.json"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "Aluminiumdust",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "aluminium_dust",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/msat/item/AluminiumdustItem.java",
+          "src/main/resources/assets/msat/models/item/aluminium_dust.json"
+        ]
+      },
+      "path": "~/Bauxite"
+    },
+    {
+      "name": "AluminiumBronze",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "aluminium_bronze",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/msat/item/AluminiumBronzeItem.java",
+          "src/main/resources/assets/msat/models/item/aluminium_bronze.json"
+        ]
+      },
+      "path": "~/Bronze"
+    },
+    {
+      "name": "AluminiumBronzeDust",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "aluminium_bronze_dust",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/msat/models/item/aluminium_bronze_dust.json",
+          "src/main/java/net/mcreator/msat/item/AluminiumBronzeDustItem.java"
+        ]
+      },
+      "path": "~/Bronze"
+    },
+    {
+      "name": "CopperDust",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "copper_dust",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/msat/item/CopperDustItem.java",
+          "src/main/resources/assets/msat/models/item/copper_dust.json"
+        ]
+      },
+      "path": "~/Copper"
+    },
+    {
+      "name": "AlCuAlbr",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "al_cu_albr",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/recipe/al_cu_albr.json"
+        ]
+      },
+      "path": "~/Bronze"
+    },
+    {
+      "name": "CopperDusttoCopper",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "copper_dustto_copper",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/msat/advancement/recipes/copper_dustto_copper.json",
+          "src/main/resources/data/msat/recipe/copper_dustto_copper.json"
+        ]
+      },
+      "path": "~/Copper"
+    }
+  ],
+  "variable_elements": [
+    {
+      "name": "craftingProgress",
+      "type": "number",
+      "scope": "map",
+      "value": "0"
+    },
+    {
+      "name": "craftingTime",
+      "type": "number",
+      "scope": "map",
+      "value": "0"
+    }
+  ],
+  "sound_elements": [],
+  "tag_elements": {
+    "BLOCKS:minecraft:needs_iron_tool": [
+      "~CUSTOM:DeepslateRedDiamondOre",
+      "~CUSTOM:RedDiamondBlock",
+      "~CUSTOM:RedDiamondOre"
+    ],
+    "ITEMS:c:ingots/aluminium": [
+      "CUSTOM:AluminiumIngot"
+    ],
+    "ITEMS:minecraft:pickaxes": [
+      "~CUSTOM:AluminiumPickaxe",
+      "~CUSTOM:Copperpickaxe",
+      "~CUSTOM:RedDiamondPickaxe"
+    ],
+    "ITEMS:minecraft:hoes": [
+      "~CUSTOM:AluminiumHoe",
+      "~CUSTOM:Copperhoe",
+      "~CUSTOM:RedDiamondhoe"
+    ],
+    "BLOCKS:minecraft:mineable/pickaxe": [
+      "~CUSTOM:RawBauxiteBlock",
+      "~CUSTOM:AluminiumBlock",
+      "~CUSTOM:DeepslateBauxiteOre",
+      "~CUSTOM:Bauxiteore",
+      "~CUSTOM:DeepslateRedDiamondOre",
+      "~CUSTOM:RedDiamondBlock",
+      "~CUSTOM:RedDiamondOre"
+    ],
+    "BLOCKS:c:ores/bauxite": [
+      "CUSTOM:Bauxiteore",
+      "CUSTOM:DeepslateBauxiteOre"
+    ],
+    "BLOCKS:minecraft:needs_stone_tool": [
+      "~CUSTOM:RawBauxiteBlock",
+      "~CUSTOM:AluminiumBlock",
+      "~CUSTOM:DeepslateBauxiteOre",
+      "~CUSTOM:Bauxiteore"
+    ],
+    "ITEMS:minecraft:axes": [
+      "~CUSTOM:AluminiumAxe",
+      "~CUSTOM:CopperAxe",
+      "~CUSTOM:RedDiamondAxe"
+    ],
+    "ITEMS:minecraft:swords": [
+      "~CUSTOM:AluminiumSword",
+      "~CUSTOM:RedDiamondSwords",
+      "~CUSTOM:CopperSword"
+    ],
+    "BLOCKS:c:ores/red_diamond": [
+      "CUSTOM:RedDiamondOre",
+      "CUSTOM:DeepslateRedDiamondOre"
+    ],
+    "ITEMS:minecraft:shovels": [
+      "~CUSTOM:AluminiumShovel",
+      "~CUSTOM:CopperShovel",
+      "~CUSTOM:RedDiamondshovel"
+    ],
+    "ITEMS:minecraft:head_armor": [
+      "~CUSTOM:Bronze.helmet"
+    ],
+    "ITEMS:minecraft:chest_armor": [
+      "~CUSTOM:Bronze.body"
+    ],
+    "ITEMS:minecraft:leg_armor": [
+      "~CUSTOM:Bronze.legs"
+    ],
+    "ITEMS:minecraft:foot_armor": [
+      "~CUSTOM:Bronze.boots"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "block.msat.deepslate_red_diamond_ore": "Deepslate Red Diamond Ore",
+      "block.msat.raw_bauxite_block": "Block Of Raw Bauxite",
+      "item.msat.aluminium_hoe": "Aluminium Hoe",
+      "item.msat.red_diamond_pickaxe": "Red Diamond Pickaxe",
+      "item.msat.aluminium_pickaxe": "Aluminium Pickaxe",
+      "item.msat.raw_bauxite": "Raw Bauxite",
+      "block.msat.aluminium_block": "Block Of Aluminium",
+      "item.msat.red_diamond_swords": "Red Diamond Swords",
+      "item.msat.copper_axe": "Copper Axe",
+      "item.msat.aluminium_sword": "Aluminium Sword",
+      "item.msat.red_diamondshovel": "Red Diamondshovel",
+      "block.msat.bauxite_ore": "Bauxite ore",
+      "item.msat.aluminium_ingot": "Aluminium Ingot",
+      "item.msat.aluminium_nugget": "Aluminium Nugget",
+      "item.msat.copper_shovel": "Copper Shovel",
+      "item.msat.copper_hoe": "Copperhoe",
+      "item.msat.red_diamond_axe": "Red Diamond Axe",
+      "item.msat.aluminium_shovel": "Aluminium Shovel",
+      "item.msat.copper_sword": "Copper Sword",
+      "block.msat.red_diamond_block": "Block of Red Diamond ",
+      "item.msat.aluminium_axe": "Aluminium Axe",
+      "block.msat.deepslate_bauxite_ore": "Deepslate Bauxite Ore",
+      "item.msat.copper_pickaxe": "Copperpickaxe",
+      "block.msat.red_diamond_ore": "Red Diamond Ore",
+      "item.msat.red_diamondhoe": "Red Diamondhoe",
+      "item.msat.red_diamond": "Red Diamond",
+      "item.msat.red_diamond_ore": "Red Diamond Ore",
+      "item.msat.red_diamond_block": "Block of Red Diamond ",
+      "item.msat.deepslate_red_diamond_ore": "Deepslate Red Diamond Ore",
+      "item.msat.bauxite_ore": "Bauxite ore",
+      "item.msat.deepslate_bauxite_ore": "Deepslate Bauxite Ore",
+      "item.msat.aluminium_block": "Block Of Aluminium",
+      "item.msat.raw_bauxite_block": "Block Of Raw Bauxite",
+      "item.msat.alloy_furnace": "Alloy Furnace",
+      "item.msat.iridium_ore": "Enderion Ore",
+      "item.msat.aluminium_bronze": "Aluminium-Bronze Ingot",
+      "item.msat.copper_dust": "Copper Dust",
+      "item.msat.aluminium_bronze_dust": "Aluminium Bronze Dust",
+      "item.msat.aluminium_dust": "Aluminiumdust",
+      "item.msat.bronze_leggings": "Bronze Leggings",
+      "item.msat.bronze_chestplate": "Bronze Chestplate",
+      "item.msat.bronze_helmet": "Bronze Helmet",
+      "item.msat.bronze_boots": "Bronze Boots"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/msat/init/MsatModBlocks.java",
+      "src/main/java/net/mcreator/msat/init/MsatModItems.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/msat/network/MsatModVariables.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/net/mcreator/msat/init/MsatModTabs.java",
+      "src/main/java/net/mcreator/msat/MsatMod.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": [
+      {
+        "name": "Red Diamond",
+        "children": []
+      },
+      {
+        "name": "Copper",
+        "children": []
+      },
+      {
+        "name": "Bauxite",
+        "children": []
+      },
+      {
+        "name": "Bronze",
+        "children": []
+      }
+    ]
+  },
+  "workspaceSettings": {
+    "modid": "msat",
+    "modName": "More Swords And Tools",
+    "version": "1.0.0",
+    "author": "goncidomi",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.1",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
+    "modElementsPackage": "net.mcreator.msat"
+  },
+  "mcreatorVersion": 202600114619
+}

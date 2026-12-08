@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "msat:aluminium_block",
+    "msat:deepslate_bauxite_ore",
+    "msat:alloy_furnace",
+    "msat:raw_bauxite_block",
+    "msat:enderion_ore",
+    "msat:red_diamond_block",
+    "msat:red_diamond_ore",
+    "msat:deepslate_red_diamond_ore",
+    "msat:bauxite_ore"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "msat:copper_pickaxe",
+    "msat:red_diamond_pickaxe",
+    "msat:aluminium_pickaxe"
+  ]
+}

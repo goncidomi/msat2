@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "ab"
+  ],
+  "key": {
+    "a": {
+      "tag": "c:dusts/copper"
+    },
+    "b": {
+      "tag": "c:dusts/aluminum"
+    }
+  },
+  "result": {
+    "id": "msat:aluminium_bronze_dust",
+    "count": 3
+  }
+}
